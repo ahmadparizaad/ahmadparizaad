@@ -1,178 +1,26 @@
-<div align="center">
+# Mohammad Ahmad
 
-<img src="https://capsule-render.vercel.app/api?type=blur&height=500&color=gradient&text=Mohammad%20Ahmad&animation=fadeIn&textBg=false&fontColor=08d8b8" />
+Full-Stack AI Engineer based in Pune, India. Open to work.
 
-<h3>Full Stack Developer | AI Enthusiast | Building the Future</h3>
+I build and run production AI agents and the full-stack product around them.
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&random=false&width=600&lines=Full+Stack+Developer;Blockchain+%26+Web3+Developer;NextJS+%26+React+Specialist;Open+Source+Contributor" alt="Typing SVG" />
+## What I have shipped
 
-<p align="center">
-  <a href="https://www.linkedin.com/in/ahmadparizaad/">
-    <img src="https://img.icons8.com/?size=50&id=xuvGCOXi8Wyg&format=png&color=000000" />
-  </a>
-  <a href="https://x.com/ahmadparizaad">
-    <img src="https://img.icons8.com/?size=50&id=yoQabS8l0qpr&format=png&color=000000" />
-  </a>
-  <a href="mailto:mohammadahmad7003@gmail.com">
-    <img src="https://img.icons8.com/?size=50&id=qyRpAggnV0zH&format=png&color=000000" />
-  </a>
-  <a href="https://drive.google.com/file/d/14E_RBXqd9N4t7HGAxLgPfknvtuKwoxGG/view">
-    <img src="https://img.icons8.com/?size=50&id=VLr4hUR8iMGF&format=png&color=000000" />
-  </a>
-</p>
+- **TeliSyn AI**: multi-tenant voice agent live in production with a client. Hindi, English and Hinglish calls, lead capture, qualification, appointment booking, follow-ups, human handoff and CRM sync. Built with LiveKit, Gemini Realtime and Twilio SIP. https://telisyn.vercel.app
+- **AI agents and WhatsApp automation**: n8n and WhatsApp Business automations for clients, including a food-ordering bot and Official Business Account setup.
+- **@pretext-studio/core**: published npm package with React hooks that predict text height before render using font metrics.
+- **Booking reliability work**: signed appointment slots, capacity checks and idempotent booking so voice agents do not double-book or hallucinate availability. I write about production agent failure modes on DEV.
 
-<img src="https://komarev.com/ghpvc/?username=ahmadparizaad&color=00D9FF&style=flat-square&label=Profile+Views" />
+## Experience
 
-</div>
+- Software Engineer, Varlyq Technologies (remote), Jun 2025 to present. React, React Native, Node.js, Express, MongoDB, AWS.
+- Founding Engineer, NapFT Technology (remote), Feb 2024 to May 2025. Built an NFT marketplace end to end, Crossmint payments, Pinata IPFS, backend APIs 40% faster, onboarding up 80%.
 
-<br/>
+## Stack
 
-## 🚀 About Me
+LiveKit, Gemini Realtime, ElevenLabs, Twilio SIP, Claude Code, MCP, n8n, WhatsApp Business API, React, Next.js, React Native, Node.js, Express, FastAPI, TypeScript, Python, MongoDB, SQL, AWS, Docker.
 
-```typescript
-const ahmad = {
-    location: "🌍 Working Remotely",
-    company: "Varlyq",
-    role: "Full Stack Developer",
-    focus: ["AI Agents", "Automation Solutions", "Web3"],
-    openTo: ["Collaboration", "Freelance", "Open Source"],
-    passion: "Building innovative solutions",
-    lifePhilosophy: "Code • Learn • Repeat"
-};
-```
+## Contact
 
-<br/>
-
-<details>
-<summary>📊 <b>More About Me (Click to expand)</b></summary>
-<br>
-
-- 🔭 Currently building innovative solutions at **[Varlyq](https://www.varlyq.com)**
-- 🌱 Deep diving into **AI Agents**, **Agentic AI**, and **Automation solutions**
-- 👯 Open to collaborating on cutting-edge tech projects
-- 💬 Ask me about **React**, **Next.js**, **Node.js**, **AI**
-- ⚡ Fun fact: I turn ideas into reality through code!
-
-</details>
-
-<br/>
-
-## 💻 Tech Stack
-
-<div align="center">
-
-<p>
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,redux,tailwind,bootstrap&theme=dark" alt="Frontend" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=nodejs,express,php,python&theme=dark" alt="Backend" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=mongodb,mysql,postgresql,redis,firebase&theme=dark" alt="Database" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=solidity&theme=dark" alt="Blockchain" />
-  <img height="48" width="48" src="https://cdn.simpleicons.org/ethereum/497493" alt="Ethereum" />
-  <img height="48" width="48" src="https://cdn.simpleicons.org/ethers/7f7f7f" alt="Ethers.js" />
-</p>
-
-<p>
-  <img src="https://skillicons.dev/icons?i=git,github,npm,vscode,docker,postman,linux,vercel,netlify&theme=dark" alt="Tools" />
-</p>
-
-</div>
-
-<br/>
-
-## 📈 GitHub Analytics
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=ahmadparizaad&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api?username=ahmadparizaad&show_icons=true&theme=default&include_all_commits=true&count_private=true&hide_border=true">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api?username=ahmadparizaad&show_icons=true&theme=github_dark&include_all_commits=true&count_private=true&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&text_color=c9d1d9" alt="GitHub Stats" />
-</picture>
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadparizaad&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=c9d1d9">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadparizaad&layout=compact&langs_count=8&theme=default&hide_border=true">
-  <img height="180em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ahmadparizaad&layout=compact&langs_count=8&theme=github_dark&hide_border=true&bg_color=0D1117&title_color=00D9FF&text_color=c9d1d9" alt="Top Languages" />
-</picture>
-
-</div>
-
-<br/>
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ahmadparizaad&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-streak-stats.herokuapp.com/?user=ahmadparizaad&theme=default&hide_border=true">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=ahmadparizaad&theme=github-dark-blue&hide_border=true&background=0D1117&stroke=00D9FF&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak" />
-</picture>
-
-</div>
-
-<br/>
-
-## 📊 Contribution Activity
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ahmadparizaad&theme=github-compact&hide_border=true&area=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF">
-  <source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=ahmadparizaad&theme=github-light&hide_border=true&area=true">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=ahmadparizaad&theme=github-compact&hide_border=true&area=true&bg_color=0D1117&color=00D9FF&line=00D9FF&point=FFFFFF" alt="Contribution Graph" />
-</picture>
-
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ahmadparizaad/ahmadparizaad/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ahmadparizaad/ahmadparizaad/output/github-contribution-grid-snake.svg">
-  <img alt="github contribution grid snake animation" src="https://raw.githubusercontent.com/ahmadparizaad/ahmadparizaad/output/github-contribution-grid-snake-dark.svg">
-</picture>
-
-</div>
-
-<br/>
-
-## 💭 Dev Quote
-
-<div align="center">
-
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark">
-  <source media="(prefers-color-scheme: light)" srcset="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=light">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark" alt="Dev Quote" />
-</picture>
-
-</div>
-
-<br/>
-
-<br/>
-
-<div align="center">
-
-### 💼 Open for Opportunities
-
-I'm always interested in collaborating on innovative projects and exploring new opportunities.
-
-**Let's connect and build something amazing together!**
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,14,20,24,30&height=100&section=footer" />
-
-</div>
+- Email: mohammadahmad7003@gmail.com
+- LinkedIn, X, GitHub: ahmadparizaad
