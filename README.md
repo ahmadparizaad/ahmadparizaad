@@ -6,7 +6,7 @@ I build and run production AI agents and the full-stack product around them.
 
 ## What I have shipped
 
-- **TeliSyn AI**: multi-tenant voice agent live in production with a client. Hindi, English and Hinglish calls, lead capture, qualification, appointment booking, follow-ups, human handoff and CRM sync. Built with LiveKit, Gemini Realtime and Twilio SIP. https://telisyn.vercel.app
+- **TeliSyn AI**: multi-tenant demo-ready voice agent, built and seeking first client. Hindi, English and Hinglish calls, lead capture, qualification, appointment booking, follow-ups, human handoff and CRM sync. Built with LiveKit, Gemini Realtime and Twilio SIP. https://telisyn.vercel.app
 - **AI agents and WhatsApp automation**: n8n and WhatsApp Business automations for clients, including a food-ordering bot and Official Business Account setup.
 - **@pretext-studio/core**: published npm package with React hooks that predict text height before render using font metrics.
 - **Booking reliability work**: signed appointment slots, capacity checks and idempotent booking so voice agents do not double-book or hallucinate availability. I write about production agent failure modes on DEV.
